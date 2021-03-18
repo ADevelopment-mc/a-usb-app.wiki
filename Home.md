@@ -1,0 +1,2 @@
+# Welcome to the A USB Kernel module wiki!
+This wiki is still in development. Please be patient until it's done. (I'll most likely make it on [ReadTheDocs](https://readthedocs.org/) but i'll try to also add it here)
